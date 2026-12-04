@@ -1,0 +1,500 @@
+numero;pasos;maximo_valor;clasificacion
+2;1;2;Primo
+3;7;16;Primo
+4;2;4;Compuesto Par
+5;5;16;Primo
+6;8;16;Compuesto Par
+7;16;52;Primo
+8;3;8;Compuesto Par
+9;19;52;Compuesto Impar
+10;6;16;Compuesto Par
+11;14;52;Primo
+12;9;16;Compuesto Par
+13;9;40;Primo
+14;17;52;Compuesto Par
+15;17;160;Compuesto Impar
+16;4;16;Compuesto Par
+17;12;52;Primo
+18;20;52;Compuesto Par
+19;20;88;Primo
+20;7;20;Compuesto Par
+21;7;64;Compuesto Impar
+22;15;52;Compuesto Par
+23;15;160;Primo
+24;10;24;Compuesto Par
+25;23;88;Compuesto Impar
+26;10;40;Compuesto Par
+27;111;9232;Compuesto Impar
+28;18;52;Compuesto Par
+29;18;88;Primo
+30;18;160;Compuesto Par
+31;106;9232;Primo
+32;5;32;Compuesto Par
+33;26;100;Compuesto Impar
+34;13;52;Compuesto Par
+35;13;160;Compuesto Impar
+36;21;52;Compuesto Par
+37;21;112;Primo
+38;21;88;Compuesto Par
+39;34;304;Compuesto Impar
+40;8;40;Compuesto Par
+41;109;9232;Primo
+42;8;64;Compuesto Par
+43;29;196;Primo
+44;16;52;Compuesto Par
+45;16;136;Compuesto Impar
+46;16;160;Compuesto Par
+47;104;9232;Primo
+48;11;48;Compuesto Par
+49;24;148;Compuesto Impar
+50;24;88;Compuesto Par
+51;24;232;Compuesto Impar
+52;11;52;Compuesto Par
+53;11;160;Primo
+54;112;9232;Compuesto Par
+55;112;9232;Compuesto Impar
+56;19;56;Compuesto Par
+57;32;196;Compuesto Impar
+58;19;88;Compuesto Par
+59;32;304;Primo
+60;19;160;Compuesto Par
+61;19;184;Primo
+62;107;9232;Compuesto Par
+63;107;9232;Compuesto Impar
+64;6;64;Compuesto Par
+65;27;196;Compuesto Impar
+66;27;100;Compuesto Par
+67;27;304;Primo
+68;14;68;Compuesto Par
+69;14;208;Compuesto Impar
+70;14;160;Compuesto Par
+71;102;9232;Primo
+72;22;72;Compuesto Par
+73;115;9232;Primo
+74;22;112;Compuesto Par
+75;14;340;Compuesto Impar
+76;22;88;Compuesto Par
+77;22;232;Compuesto Impar
+78;35;304;Compuesto Par
+79;35;808;Primo
+80;9;80;Compuesto Par
+81;22;244;Compuesto Impar
+82;110;9232;Compuesto Par
+83;110;9232;Primo
+84;9;84;Compuesto Par
+85;9;256;Compuesto Impar
+86;30;196;Compuesto Par
+87;30;592;Compuesto Impar
+88;17;88;Compuesto Par
+89;30;304;Primo
+90;17;136;Compuesto Par
+91;92;9232;Compuesto Impar
+92;17;160;Compuesto Par
+93;17;280;Compuesto Impar
+94;105;9232;Compuesto Par
+95;105;9232;Compuesto Impar
+96;12;96;Compuesto Par
+97;118;9232;Primo
+98;25;148;Compuesto Par
+99;25;448;Compuesto Impar
+100;25;100;Compuesto Par
+101;25;304;Primo
+102;25;232;Compuesto Par
+103;87;9232;Primo
+104;12;104;Compuesto Par
+105;38;808;Compuesto Impar
+106;12;160;Compuesto Par
+107;100;9232;Primo
+108;113;9232;Compuesto Par
+109;113;9232;Primo
+110;113;9232;Compuesto Par
+111;69;9232;Compuesto Impar
+112;20;112;Compuesto Par
+113;12;340;Primo
+114;33;196;Compuesto Par
+115;33;520;Compuesto Impar
+116;20;116;Compuesto Par
+117;20;352;Compuesto Impar
+118;33;304;Compuesto Par
+119;33;808;Compuesto Impar
+120;20;160;Compuesto Par
+121;95;9232;Compuesto Impar
+122;20;184;Compuesto Par
+123;46;628;Compuesto Impar
+124;108;9232;Compuesto Par
+125;108;9232;Compuesto Impar
+126;108;9232;Compuesto Par
+127;46;4372;Primo
+128;7;128;Compuesto Par
+129;121;9232;Compuesto Impar
+130;28;196;Compuesto Par
+131;28;592;Primo
+132;28;132;Compuesto Par
+133;28;400;Compuesto Impar
+134;28;304;Compuesto Par
+135;41;916;Compuesto Impar
+136;15;136;Compuesto Par
+137;90;9232;Primo
+138;15;208;Compuesto Par
+139;41;628;Primo
+140;15;160;Compuesto Par
+141;15;424;Compuesto Impar
+142;103;9232;Compuesto Par
+143;103;9232;Compuesto Impar
+144;23;144;Compuesto Par
+145;116;9232;Compuesto Impar
+146;116;9232;Compuesto Par
+147;116;9232;Compuesto Impar
+148;23;148;Compuesto Par
+149;23;448;Primo
+150;15;340;Compuesto Par
+151;15;1024;Primo
+152;23;152;Compuesto Par
+153;36;520;Compuesto Impar
+154;23;232;Compuesto Par
+155;85;9232;Compuesto Impar
+156;36;304;Compuesto Par
+157;36;472;Primo
+158;36;808;Compuesto Par
+159;54;9232;Compuesto Impar
+160;10;160;Compuesto Par
+161;98;9232;Compuesto Impar
+162;23;244;Compuesto Par
+163;23;736;Primo
+164;111;9232;Compuesto Par
+165;111;9232;Compuesto Impar
+166;111;9232;Compuesto Par
+167;67;9232;Primo
+168;10;168;Compuesto Par
+169;49;4372;Compuesto Impar
+170;10;256;Compuesto Par
+171;124;9232;Compuesto Impar
+172;31;196;Compuesto Par
+173;31;520;Primo
+174;31;592;Compuesto Par
+175;80;9232;Compuesto Impar
+176;18;176;Compuesto Par
+177;31;532;Compuesto Impar
+178;31;304;Compuesto Par
+179;31;808;Primo
+180;18;180;Compuesto Par
+181;18;544;Primo
+182;93;9232;Compuesto Par
+183;93;9232;Compuesto Impar
+184;18;184;Compuesto Par
+185;44;628;Compuesto Impar
+186;18;280;Compuesto Par
+187;44;952;Compuesto Impar
+188;106;9232;Compuesto Par
+189;106;9232;Compuesto Impar
+190;106;9232;Compuesto Par
+191;44;4372;Primo
+192;13;192;Compuesto Par
+193;119;9232;Primo
+194;119;9232;Compuesto Par
+195;119;9232;Compuesto Impar
+196;26;196;Compuesto Par
+197;26;592;Primo
+198;26;448;Compuesto Par
+199;119;9232;Primo
+200;26;200;Compuesto Par
+201;18;1024;Compuesto Impar
+202;26;304;Compuesto Par
+203;39;916;Compuesto Impar
+204;26;232;Compuesto Par
+205;26;616;Compuesto Impar
+206;88;9232;Compuesto Par
+207;88;9232;Compuesto Impar
+208;13;208;Compuesto Par
+209;39;628;Compuesto Impar
+210;39;808;Compuesto Par
+211;39;952;Primo
+212;13;212;Compuesto Par
+213;13;640;Compuesto Impar
+214;101;9232;Compuesto Par
+215;101;9232;Compuesto Impar
+216;114;9232;Compuesto Par
+217;26;736;Compuesto Impar
+218;114;9232;Compuesto Par
+219;52;1672;Compuesto Impar
+220;114;9232;Compuesto Par
+221;114;9232;Compuesto Impar
+222;70;9232;Compuesto Par
+223;70;9232;Primo
+224;21;224;Compuesto Par
+225;52;4372;Compuesto Impar
+226;13;340;Compuesto Par
+227;13;1024;Primo
+228;34;228;Compuesto Par
+229;34;688;Primo
+230;34;520;Compuesto Par
+231;127;9232;Compuesto Impar
+232;21;232;Compuesto Par
+233;83;9232;Primo
+234;21;352;Compuesto Par
+235;127;9232;Compuesto Impar
+236;34;304;Compuesto Par
+237;34;712;Compuesto Impar
+238;34;808;Compuesto Par
+239;52;9232;Primo
+240;21;240;Compuesto Par
+241;21;724;Primo
+242;96;9232;Compuesto Par
+243;96;9232;Compuesto Impar
+244;21;244;Compuesto Par
+245;21;736;Compuesto Impar
+246;47;628;Compuesto Par
+247;47;1672;Compuesto Impar
+248;109;9232;Compuesto Par
+249;47;952;Compuesto Impar
+250;109;9232;Compuesto Par
+251;65;9232;Primo
+252;109;9232;Compuesto Par
+253;109;9232;Compuesto Impar
+254;47;4372;Compuesto Par
+255;47;13120;Compuesto Impar
+256;8;256;Compuesto Par
+257;122;9232;Primo
+258;122;9232;Compuesto Par
+259;122;9232;Compuesto Impar
+260;29;260;Compuesto Par
+261;29;784;Compuesto Impar
+262;29;592;Compuesto Par
+263;78;9232;Primo
+264;29;264;Compuesto Par
+265;122;9232;Compuesto Impar
+266;29;400;Compuesto Par
+267;21;1204;Compuesto Impar
+268;29;304;Compuesto Par
+269;29;808;Primo
+270;42;916;Compuesto Par
+271;42;2752;Primo
+272;16;272;Compuesto Par
+273;29;820;Compuesto Impar
+274;91;9232;Compuesto Par
+275;91;9232;Compuesto Impar
+276;16;276;Compuesto Par
+277;16;832;Primo
+278;42;628;Compuesto Par
+279;42;1888;Compuesto Impar
+280;16;280;Compuesto Par
+281;42;952;Primo
+282;16;424;Compuesto Par
+283;60;9232;Primo
+284;104;9232;Compuesto Par
+285;104;9232;Compuesto Impar
+286;104;9232;Compuesto Par
+287;42;4372;Compuesto Impar
+288;24;288;Compuesto Par
+289;29;868;Compuesto Impar
+290;117;9232;Compuesto Par
+291;117;9232;Compuesto Impar
+292;117;9232;Compuesto Par
+293;117;9232;Primo
+294;117;9232;Compuesto Par
+295;55;2248;Compuesto Impar
+296;24;296;Compuesto Par
+297;73;9232;Compuesto Impar
+298;24;448;Compuesto Par
+299;117;9232;Compuesto Impar
+300;16;340;Compuesto Par
+301;16;904;Compuesto Impar
+302;16;1024;Compuesto Par
+303;42;3076;Compuesto Impar
+304;24;304;Compuesto Par
+305;37;916;Compuesto Impar
+306;37;520;Compuesto Par
+307;37;1384;Primo
+308;24;308;Compuesto Par
+309;24;928;Compuesto Impar
+310;86;9232;Compuesto Par
+311;86;9232;Primo
+312;37;312;Compuesto Par
+313;130;9232;Primo
+314;37;472;Compuesto Par
+315;37;1600;Compuesto Impar
+316;37;808;Compuesto Par
+317;37;952;Primo
+318;55;9232;Compuesto Par
+319;55;9232;Compuesto Impar
+320;11;320;Compuesto Par
+321;24;964;Compuesto Impar
+322;99;9232;Compuesto Par
+323;99;9232;Compuesto Impar
+324;24;324;Compuesto Par
+325;24;976;Compuesto Impar
+326;24;736;Compuesto Par
+327;143;9232;Compuesto Impar
+328;112;9232;Compuesto Par
+329;50;1672;Compuesto Impar
+330;112;9232;Compuesto Par
+331;24;1492;Primo
+332;112;9232;Compuesto Par
+333;112;9232;Compuesto Impar
+334;68;9232;Compuesto Par
+335;68;9232;Compuesto Impar
+336;11;336;Compuesto Par
+337;112;9232;Primo
+338;50;4372;Compuesto Par
+339;50;4372;Compuesto Impar
+340;11;340;Compuesto Par
+341;11;1024;Compuesto Impar
+342;125;9232;Compuesto Par
+343;125;9232;Compuesto Impar
+344;32;344;Compuesto Par
+345;125;9232;Compuesto Impar
+346;32;520;Compuesto Par
+347;125;9232;Primo
+348;32;592;Compuesto Par
+349;32;1048;Primo
+350;81;9232;Compuesto Par
+351;81;9232;Compuesto Impar
+352;19;352;Compuesto Par
+353;125;9232;Primo
+354;32;532;Compuesto Par
+355;32;1600;Compuesto Impar
+356;32;356;Compuesto Par
+357;32;1072;Compuesto Impar
+358;32;808;Compuesto Par
+359;50;9232;Primo
+360;19;360;Compuesto Par
+361;45;2752;Compuesto Impar
+362;19;544;Compuesto Par
+363;45;1636;Compuesto Impar
+364;94;9232;Compuesto Par
+365;94;9232;Compuesto Impar
+366;94;9232;Compuesto Par
+367;45;4192;Primo
+368;19;368;Compuesto Par
+369;19;1108;Compuesto Impar
+370;45;628;Compuesto Par
+371;45;1672;Compuesto Impar
+372;19;372;Compuesto Par
+373;19;1120;Primo
+374;45;952;Compuesto Par
+375;45;2536;Compuesto Impar
+376;107;9232;Compuesto Par
+377;63;9232;Compuesto Impar
+378;107;9232;Compuesto Par
+379;58;2752;Primo
+380;107;9232;Compuesto Par
+381;107;9232;Compuesto Impar
+382;45;4372;Compuesto Par
+383;45;13120;Primo
+384;14;384;Compuesto Par
+385;32;1156;Compuesto Impar
+386;120;9232;Compuesto Par
+387;120;9232;Compuesto Impar
+388;120;9232;Compuesto Par
+389;120;9232;Primo
+390;120;9232;Compuesto Par
+391;120;9232;Compuesto Impar
+392;27;392;Compuesto Par
+393;58;2248;Compuesto Impar
+394;27;592;Compuesto Par
+395;76;9232;Compuesto Impar
+396;27;448;Compuesto Par
+397;27;1192;Primo
+398;120;9232;Compuesto Par
+399;120;9232;Compuesto Impar
+400;27;400;Compuesto Par
+401;19;1204;Primo
+402;19;1024;Compuesto Par
+403;19;1816;Compuesto Impar
+404;27;404;Compuesto Par
+405;27;1216;Compuesto Impar
+406;40;916;Compuesto Par
+407;40;2752;Compuesto Impar
+408;27;408;Compuesto Par
+409;40;1384;Primo
+410;27;616;Compuesto Par
+411;133;9232;Compuesto Impar
+412;89;9232;Compuesto Par
+413;89;9232;Compuesto Impar
+414;89;9232;Compuesto Par
+415;133;9232;Compuesto Impar
+416;14;416;Compuesto Par
+417;133;9232;Compuesto Impar
+418;40;628;Compuesto Par
+419;40;1888;Primo
+420;40;808;Compuesto Par
+421;40;1264;Primo
+422;40;952;Compuesto Par
+423;32;3220;Compuesto Impar
+424;14;424;Compuesto Par
+425;58;9232;Compuesto Impar
+426;14;640;Compuesto Par
+427;53;2752;Compuesto Impar
+428;102;9232;Compuesto Par
+429;102;9232;Compuesto Impar
+430;102;9232;Compuesto Par
+431;40;4372;Primo
+432;115;9232;Compuesto Par
+433;27;1300;Primo
+434;27;736;Compuesto Par
+435;27;1960;Compuesto Impar
+436;115;9232;Compuesto Par
+437;115;9232;Compuesto Impar
+438;53;1672;Compuesto Par
+439;53;2968;Primo
+440;115;9232;Compuesto Par
+441;27;1492;Compuesto Impar
+442;115;9232;Compuesto Par
+443;53;2248;Primo
+444;71;9232;Compuesto Par
+445;71;9232;Compuesto Impar
+446;71;9232;Compuesto Par
+447;97;39364;Compuesto Impar
+448;22;448;Compuesto Par
+449;115;9232;Primo
+450;53;4372;Compuesto Par
+451;53;4372;Compuesto Impar
+452;14;452;Compuesto Par
+453;14;1360;Compuesto Impar
+454;14;1024;Compuesto Par
+455;40;3076;Compuesto Impar
+456;35;456;Compuesto Par
+457;128;9232;Primo
+458;35;688;Compuesto Par
+459;128;9232;Compuesto Impar
+460;35;520;Compuesto Par
+461;35;1384;Primo
+462;128;9232;Compuesto Par
+463;128;9232;Primo
+464;22;464;Compuesto Par
+465;35;1396;Compuesto Impar
+466;84;9232;Compuesto Par
+467;84;9232;Primo
+468;22;468;Compuesto Par
+469;22;1408;Compuesto Impar
+470;128;9232;Compuesto Par
+471;128;9232;Compuesto Impar
+472;35;472;Compuesto Par
+473;35;1600;Compuesto Impar
+474;35;712;Compuesto Par
+475;27;3616;Compuesto Impar
+476;35;808;Compuesto Par
+477;35;1432;Compuesto Impar
+478;53;9232;Compuesto Par
+479;53;9232;Primo
+480;22;480;Compuesto Par
+481;48;2752;Compuesto Impar
+482;22;724;Compuesto Par
+483;22;2176;Compuesto Impar
+484;97;9232;Compuesto Par
+485;97;9232;Compuesto Impar
+486;97;9232;Compuesto Par
+487;141;9232;Primo
+488;22;488;Compuesto Par
+489;48;4192;Compuesto Impar
+490;22;736;Compuesto Par
+491;141;9232;Primo
+492;48;628;Compuesto Par
+493;48;1480;Compuesto Impar
+494;48;1672;Compuesto Par
+495;97;14308;Compuesto Impar
+496;110;9232;Compuesto Par
+497;22;1492;Compuesto Impar
+498;48;952;Compuesto Par
+499;48;2248;Primo
+500;110;9232;Compuesto Par
